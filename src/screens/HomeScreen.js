@@ -4,7 +4,7 @@ import { useLanguage } from '../contexts/LanguageContext';
 import AdBanner from '../components/AdBanner';
 
 export default function HomeScreen({ navigation }) {
-  const { t, language } = useLanguage();
+  const { t, language, toggleLanguage } = useLanguage();
 
   const handleStartLearning = () => {
     navigation.navigate('Learn');
@@ -22,6 +22,13 @@ export default function HomeScreen({ navigation }) {
     <SafeAreaView style={styles.safeArea}>
       <ScrollView contentContainerStyle={styles.container}>
         
+        {/* Top Actions Row */}
+        <View style={styles.topActions}>
+          <TouchableOpacity style={styles.langToggle} onPress={toggleLanguage}>
+            <Text style={styles.langToggleText}>{language === 'en' ? '🌎 EN' : '🌎 ES'}</Text>
+          </TouchableOpacity>
+        </View>
+
         {/* Hero Section */}
         <View style={styles.heroSection}>
           <View style={styles.badge}>
@@ -87,6 +94,24 @@ const styles = StyleSheet.create({
   container: {
     padding: 20,
     paddingBottom: 40,
+  },
+  topActions: {
+    flexDirection: 'row',
+    justifyContent: 'flex-end',
+    marginBottom: 10,
+  },
+  langToggle: {
+    backgroundColor: 'rgba(255, 255, 255, 0.05)',
+    paddingHorizontal: 12,
+    paddingVertical: 6,
+    borderRadius: 16,
+    borderWidth: 1,
+    borderColor: 'rgba(255, 255, 255, 0.1)',
+  },
+  langToggleText: {
+    color: '#94a3b8',
+    fontWeight: 'bold',
+    fontSize: 12,
   },
   heroSection: {
     alignItems: 'center',

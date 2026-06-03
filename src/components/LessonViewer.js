@@ -298,7 +298,7 @@ export default function LessonViewer({
             </TouchableOpacity>
           ) : onNext ? (
             <TouchableOpacity style={[styles.actionBtn, styles.btnNext]} onPress={onNext}>
-              <Text style={styles.btnTextWhite}>{t('lesson.nextModule', { default: `Next: ${nextModuleTitle}` })}</Text>
+              <Text style={styles.btnTextWhite}>{t('lesson.nextModule', { title: nextModuleTitle })}</Text>
             </TouchableOpacity>
           ) : (
             <TouchableOpacity style={[styles.actionBtn, styles.btnFinish]} onPress={onClose}>
