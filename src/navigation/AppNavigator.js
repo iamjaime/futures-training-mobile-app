@@ -16,7 +16,7 @@ export default function AppNavigator() {
     <NavigationContainer theme={DarkTheme}>
       <Tab.Navigator
         screenOptions={({ route }) => ({
-          headerShown: true,
+          headerShown: false,
           headerStyle: {
             backgroundColor: '#0f172a', // slate-900
             borderBottomWidth: 1,
