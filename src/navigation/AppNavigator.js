@@ -1,6 +1,7 @@
 import React from 'react';
 import { createBottomTabNavigator } from '@react-navigation/bottom-tabs';
-import { NavigationContainer } from '@react-navigation/native';
+import { NavigationContainer, DarkTheme } from '@react-navigation/native';
+import { Ionicons } from '@expo/vector-icons';
 import HomeScreen from '../screens/HomeScreen';
 import LearnScreen from '../screens/LearnScreen';
 import GlossaryScreen from '../screens/GlossaryScreen';
@@ -12,13 +13,48 @@ export default function AppNavigator() {
   const { t } = useLanguage();
 
   return (
-    <NavigationContainer>
+    <NavigationContainer theme={DarkTheme}>
       <Tab.Navigator
-        screenOptions={{
+        screenOptions={({ route }) => ({
           headerShown: true,
-          tabBarActiveTintColor: '#0ea5e9', // e.g. blue for active
-          tabBarInactiveTintColor: 'gray',
-        }}
+          headerStyle: {
+            backgroundColor: '#0f172a', // slate-900
+            borderBottomWidth: 1,
+            borderBottomColor: '#1e293b', // slate-800
+            elevation: 0,
+            shadowOpacity: 0,
+          },
+          headerTintColor: '#f8fafc', // slate-50
+          headerTitleStyle: {
+            fontWeight: 'bold',
+            fontSize: 18,
+          },
+          tabBarLabelStyle: {
+            fontSize: 12,
+            fontWeight: '600',
+            paddingBottom: 4,
+          },
+          tabBarStyle: {
+            backgroundColor: '#0f172a',
+            borderTopWidth: 1,
+            borderTopColor: '#1e293b',
+            paddingTop: 8,
+            minHeight: 65,
+          },
+          tabBarActiveTintColor: '#38bdf8', // sky-400
+          tabBarInactiveTintColor: '#64748b', // slate-500
+          tabBarIcon: ({ focused, color, size }) => {
+            let iconName;
+            if (route.name === 'Home') {
+              iconName = focused ? 'home' : 'home-outline';
+            } else if (route.name === 'Learn') {
+              iconName = focused ? 'book' : 'book-outline';
+            } else if (route.name === 'Glossary') {
+              iconName = focused ? 'library' : 'library-outline';
+            }
+            return <Ionicons name={iconName} size={size} color={color} />;
+          },
+        })}
       >
         <Tab.Screen 
           name="Home" 
