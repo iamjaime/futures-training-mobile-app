@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Home",
+    "learn": "Learn",
+    "glossary": "Glossary",
+    "completed": "completed",
+    "toggleLanguage": "Toggle Language"
+  },
+  "home": {
+    "blueprint": "Futures Trading Blueprint",
+    "masterFutures": "Master Futures",
+    "trading": "Trading",
+    "subtitle": "A complete, structured path from beginner foundations to professional execution models.",
+    "yourProgress": "Your Progress",
+    "modulesCompleted": "{completed} of {total} modules completed",
+    "continueLearning": "Continue Learning →",
+    "beginCourse": "Begin Course →",
+    "startLearning": "Start Learning",
+    "explore": "Explore",
+    "viewGlossary": "View Glossary",
+    "features": {
+      "modulesTitle": "21 Modules",
+      "modulesDesc": "Structured from beginner to advanced with zero fluff",
+      "smartMoneyTitle": "Smart Money",
+      "smartMoneyDesc": "Learn the concepts institutions actually use to trade",
+      "glossaryTitle": "Glossary",
+      "glossaryDesc": "Quick-reference for every term and concept"
+    },
+    "learningPath": "Your Learning Path",
+    "phasesDesc": "5 phases to complete mastery"
+  },
+  "learn": {
+    "title": "Course Modules",
+    "subtitle": "Complete all 21 modules to master futures trading from foundations to execution.",
+    "courseComplete": "Course Complete!",
+    "courseCompleteDesc": "You've completed the Futures Trading Blueprint. Time to apply your knowledge.",
+    "blueprintComplete": "Blueprint Complete!",
+    "blueprintCompleteDesc": "You've successfully mastered the Futures Trading Blueprint. Here is your final performance report across all interactive simulations.",
+    "modulesCompletedStats": "Modules Completed",
+    "overallAverage": "Overall Average",
+    "moduleScores": "Module Scores",
+    "resetProgress": "Reset All Progress",
+    "confirmReset": "Are you sure you want to reset all your progress? This cannot be undone.",
+    "modulesCompletedText": "modules completed",
+    "allModules": "All"
+  },
+  "glossary": {
+    "title": "Trading Glossary",
+    "subtitle": "A quick reference for essential trading terminology.",
+    "searchPlaceholder": "Search terms...",
+    "noResults": "No terms found for '{query}'"
+  },
+  "lesson": {
+    "module": "MODULE",
+    "readTime": "{time} read",
+    "completed": "Completed",
+    "retakeQuiz": "Retake Quiz",
+    "takeQuiz": "Take Quiz to Pass →",
+    "markComplete": "Mark as Complete →",
+    "nextModule": "Next: {title} →",
+    "finish": "Finish & View Stats →"
+  },
+  "onboarding": {
+    "welcomeTitle": "Welcome to",
+    "welcomeSubtitle": "The complete path to mastering institutional trading.",
+    "startJourney": "Start Your Journey",
+    "step1Title": "Zero Fluff",
+    "step1Desc": "Learn only what actually matters. No retail patterns, no outdated indicators.",
+    "step2Title": "Interactive Learning",
+    "step2Desc": "Don't just read. Practice identifying setups on simulated price action charts.",
+    "step3Title": "Track Progress",
+    "step3Desc": "Complete modules, pass quizzes, and build your confidence before trading live capital.",
+    "next": "Next",
+    "begin": "Begin Training"
+  }
+}

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <script src="https://unpkg.com/lightweight-charts@4.2.1/dist/lightweight-charts.standalone.production.js"></script>
+  <style>
+    body { margin: 0; padding: 0; background-color: #0b1120; color: #fff; font-family: sans-serif; height: 100vh; display: flex; flex-direction: column; }
+    #container { flex: 1; padding: 16px; }
+    .chart-wrapper { position: relative; width: 100%; height: 350px; background: #0f172a; border: 1px solid #1e293b; border-radius: 12px; }
+    .chart-container { width: 100%; height: 100%; }
+  </style>
+</head>
+<body>
+  <h2>Test Chart</h2>
+  <div id="container">
+    <div class="chart-wrapper">
+      <div id="chart-container" class="chart-container"></div>
+    </div>
+  </div>
+
+  <script>
+    const data = [
+      { time: '2023-02-01', open: 100, high: 110, low: 90, close: 105 },
+      { time: '2023-02-02', open: 105, high: 108, low: 102, close: 104 },
+      { time: '2023-02-03', open: 104, high: 107, low: 101, close: 106 },
+      { time: '2023-02-04', open: 106, high: 109, low: 103, close: 105 },
+      { time: '2023-02-05', open: 105, high: 120, low: 100, close: 118 }
+    ];
+
+    function parseToUnix(t) {
+      const [year, month, day] = t.split('-');
+      return Date.UTC(year, month - 1, day, 0, 0, 0) / 1000;
+    }
+
+    const processedData = data.map(d => ({ ...d, time: parseToUnix(d.time) }));
+
+    const chart = LightweightCharts.createChart(document.getElementById('chart-container'), {
+      autoSize: true,
+      layout: { background: { type: 'solid', color: 'transparent' }, textColor: '#94a3b8' },
+      grid: { vertLines: { color: 'rgba(255, 255, 255, 0.03)' }, horzLines: { color: 'rgba(255, 255, 255, 0.03)' } },
+      timeScale: { timeVisible: false, borderColor: 'rgba(255, 255, 255, 0.1)', barSpacing: 15, rightOffset: 12 },
+      rightPriceScale: { borderColor: 'rgba(255, 255, 255, 0.1)', autoScale: true },
+    });
+
+    const series = chart.addCandlestickSeries({
+      upColor: '#10b981', downColor: '#ef4444',
+      borderVisible: false, wickUpColor: '#10b981', wickDownColor: '#ef4444'
+    });
+
+    series.setData(processedData);
+    chart.timeScale().setVisibleLogicalRange({ from: -0.5, to: Math.max(10, processedData.length + 1) });
+    
+    console.log("Data set to chart:", processedData);
+  </script>
+</body>
+</html>

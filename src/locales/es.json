@@ -1,0 +1,76 @@
+{
+  "nav": {
+    "home": "Inicio",
+    "learn": "Aprender",
+    "glossary": "Glosario",
+    "completed": "completados",
+    "toggleLanguage": "Cambiar Idioma"
+  },
+  "home": {
+    "blueprint": "Plan de Trading de Futuros",
+    "masterFutures": "Domina el Trading",
+    "trading": "de Futuros",
+    "subtitle": "Un camino completo y estructurado desde fundamentos básicos hasta modelos de ejecución profesionales.",
+    "yourProgress": "Tu Progreso",
+    "modulesCompleted": "{completed} de {total} módulos completados",
+    "continueLearning": "Continuar Aprendiendo →",
+    "beginCourse": "Comenzar Curso →",
+    "startLearning": "Empezar a Aprender",
+    "explore": "Explorar",
+    "viewGlossary": "Ver Glosario",
+    "features": {
+      "modulesTitle": "21 Módulos",
+      "modulesDesc": "Estructurado de principiante a avanzado, sin relleno",
+      "smartMoneyTitle": "Dinero Inteligente",
+      "smartMoneyDesc": "Aprende los conceptos que las instituciones realmente usan",
+      "glossaryTitle": "Glosario",
+      "glossaryDesc": "Referencia rápida para cada término y concepto"
+    },
+    "learningPath": "Tu Ruta de Aprendizaje",
+    "phasesDesc": "5 fases para alcanzar la maestría"
+  },
+  "learn": {
+    "title": "Módulos del Curso",
+    "subtitle": "Completa los 21 módulos para dominar el trading de futuros desde los fundamentos hasta la ejecución.",
+    "courseComplete": "¡Curso Completado!",
+    "courseCompleteDesc": "Has completado el Plan de Trading de Futuros. Es hora de aplicar tus conocimientos.",
+    "blueprintComplete": "¡Plan Completado!",
+    "blueprintCompleteDesc": "Has dominado con éxito el Plan de Trading de Futuros. Aquí está tu informe de rendimiento final en todas las simulaciones interactivas.",
+    "modulesCompletedStats": "Módulos Completados",
+    "overallAverage": "Promedio General",
+    "moduleScores": "Puntuaciones de Módulos",
+    "resetProgress": "Reiniciar Todo el Progreso",
+    "confirmReset": "¿Estás seguro de que quieres reiniciar todo tu progreso? Esto no se puede deshacer.",
+    "modulesCompletedText": "módulos completados",
+    "allModules": "Todos"
+  },
+  "glossary": {
+    "title": "Glosario de Trading",
+    "subtitle": "Una referencia rápida para la terminología esencial de trading.",
+    "searchPlaceholder": "Buscar términos...",
+    "noResults": "No se encontraron términos para '{query}'"
+  },
+  "lesson": {
+    "module": "MÓDULO",
+    "readTime": "{time} de lectura",
+    "completed": "Completado",
+    "retakeQuiz": "Repetir Prueba",
+    "takeQuiz": "Tomar Prueba para Aprobar →",
+    "markComplete": "Marcar como Completado →",
+    "nextModule": "Siguiente: {title} →",
+    "finish": "Finalizar y Ver Estadísticas →"
+  },
+  "onboarding": {
+    "welcomeTitle": "Bienvenido a",
+    "welcomeSubtitle": "El camino completo para dominar el trading institucional.",
+    "startJourney": "Comienza tu Viaje",
+    "step1Title": "Sin Relleno",
+    "step1Desc": "Aprende solo lo que realmente importa. Sin patrones minoristas ni indicadores obsoletos.",
+    "step2Title": "Aprendizaje Interactivo",
+    "step2Desc": "No solo leas. Practica identificando configuraciones en gráficos simulados.",
+    "step3Title": "Sigue tu Progreso",
+    "step3Desc": "Completa módulos, aprueba pruebas y construye confianza antes de operar con capital real.",
+    "next": "Siguiente",
+    "begin": "Comenzar Entrenamiento"
+  }
+}
